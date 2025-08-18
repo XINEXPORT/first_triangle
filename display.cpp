@@ -3,16 +3,24 @@ display.cpp
 Description: The display view for our shapes
 */
 
- #include "display.h"
+#include "display.h"
 
-void render(void);
+/*
+Display
+Description: The Display Constructor
+*/
+Display::Display() {
+    button = 0;
+    state = 0;
+    x = 0;
+    y = 0    
+}
 
-//keyboard and mouse events
-void keyboard(unsigned char c, int x, int y);
-void mouse(int button, int state, int x, int y);
-
-void keyboard(unsigned char c, int x, int y) {
-    //char c is key press, x & y is the position of the key
+/*
+keyboard
+Description:
+*/
+void Display::keyboard(unsigned char c, int x, int y) {
     if (c == 27) {
         (void)x;
         (void)y;
@@ -20,7 +28,11 @@ void keyboard(unsigned char c, int x, int y) {
     }
 }
 
-void mouse (int button, int state, int x, int y) {
+/*
+mouse
+Description:
+*/
+void Display:: mouse(int button, int state, int x, int y) {
      if(button == GLUT_RIGHT_BUTTON) {
         (void)x;
         (void)y;
@@ -29,7 +41,18 @@ void mouse (int button, int state, int x, int y) {
      }
 }
 
-void render(void) {
-    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+/*
+initialize
+Description:
+*/
+void Display::initialize(argc, char** argv) {
+    
+}
+
+/*
+render
+Description: 
+*/
+void Display::render(void) {
 
 }
