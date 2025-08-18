@@ -16,8 +16,17 @@ class Triangle{
         Triangle();
         //destructor
         ~Triangle();
-    private:
-        
 
+        //setters
+        void setVertex1();
+        void setVertex2();
+        void setVertex3();
+        
+    private:
+        float x;
+        float y;
+        float r;
+        float g;
+        float b;
 }
 #endif

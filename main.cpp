@@ -4,6 +4,7 @@ Description: The display view for our shapes
 */
 
 #include "triangle.h"
+#include "display.h"
 
 
 int main(int argc, char** argv) {
